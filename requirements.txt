@@ -1,0 +1,7 @@
+fastapi>=0.121,<1.0
+uvicorn[standard]>=0.38,<1.0
+SQLAlchemy>=2.0.44,<3.0
+pyodbc>=5.3,<6.0
+pydantic>=2.12,<3.0
+python-dotenv>=1.2,<2.0
+python-multipart>=0.0.20,<1.0
